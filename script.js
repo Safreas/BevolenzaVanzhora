@@ -11,28 +11,30 @@ const inti = {
 let nomor = { Putra: 0, Putri: 0 };
 const contoh = (g, n) => Array.from({ length: n }, () => `Anggota ${g} ${++nomor[g]}`);
 
-// Putra: 6 divisi (gabungan) = 28 anggota + 6 inti = 34
+// Putra: 7 divisi = 28 anggota + 6 inti = 34
 const divisiPutra = {
-  "Ibadah & Pendidikan": contoh("Putra", 5),
-  "Bahasa": contoh("Putra", 5),
-  "Keamanan": contoh("Putra", 5),
-  "Kebersihan & Kesehatan": contoh("Putra", 5),
+  "Ibadah & Pendidikan": contoh("Putra", 4),
+  "Bahasa": contoh("Putra", 4),
+  "Keamanan": contoh("Putra", 4),
+  "Kebersihan & Kesehatan": contoh("Putra", 4),
   "Olahraga & Kesenian": contoh("Putra", 4),
-  "Penerangan & Konsumsi": contoh("Putra", 4)
+  "Penerangan & Konsumsi": contoh("Putra", 4),
+  "Koperasi": contoh("Putra", 4)
 };
 
-// Putri: 10 divisi = 48 anggota + 6 inti = 54
+// Putri: 11 divisi = 48 anggota + 6 inti = 54
 const divisiPutri = {
   "Ibadah": contoh("Putri", 5),
   "Pendidikan": contoh("Putri", 5),
   "Bahasa": contoh("Putri", 5),
   "Keamanan": contoh("Putri", 5),
-  "Kebersihan": contoh("Putri", 5),
-  "Kesehatan": contoh("Putri", 5),
-  "Olahraga": contoh("Putri", 5),
-  "Kesenian": contoh("Putri", 5),
+  "Kebersihan": contoh("Putri", 4),
+  "Kesehatan": contoh("Putri", 4),
+  "Olahraga": contoh("Putri", 4),
+  "Kesenian": contoh("Putri", 4),
   "Penerangan": contoh("Putri", 4),
-  "Konsumsi": contoh("Putri", 4)
+  "Konsumsi": contoh("Putri", 4),
+  "Koperasi": contoh("Putri", 4)
 };
 
 // Tanggal: TAHUN-BULAN-HARI

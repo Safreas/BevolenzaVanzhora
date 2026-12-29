@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OPBS Bevolenza Vanzhora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="atas">
+    <a class="merek" href="#beranda"><u>OP</u>BS</a>
+    <button id="tombolMenu" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav aria-label="Menu utama">
+      <a href="#profil">Profil</a>
+      <a href="#anggota">Anggota</a>
+      <a href="#acara">Acara</a>
+      <a class="pil" href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="beranda">
+      <div class="lencana">Angkatan Bevolenza Vanzhora</div>
+      <div class="isi">
+        <h1>Organisasi<br>Pelajar <span>Boarding<br>School</span></h1>
+        <div class="bawah">
+          <p>Profil organisasi, anggota, dan agenda acara OPBS angkatan Bevolenza Vanzhora.</p>
+          <a class="tautan" href="#acara">Lihat acara ↘</a>
+          <div class="angka" id="angka"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="pita" aria-hidden="true"><div id="pita"></div></div>
+
+    <section class="bagian" id="profil">
+      <h2>Organisasi Pelajar Boarding School <span>(OPBS)<br>Bevolenza Vanzhora</span></h2>
+    </section>
+
+    <section class="bagian" id="anggota">
+      <h2>Anggota <span>Kami</span></h2>
+      <div class="pilihan" id="pilihGender">
+        <button data-g="putra" class="aktif">Putra</button>
+        <button data-g="putri">Putri</button>
+      </div>
+      <div class="chips" id="pilihDivisi"></div>
+      <div class="panggung">
+        <div class="slider" id="slider" tabindex="0" aria-label="Daftar anggota, geser ke samping"></div>
+        <button class="panah kiri" id="mundur" aria-label="Sebelumnya">‹</button>
+        <button class="panah kanan" id="maju" aria-label="Berikutnya">›</button>
+      </div>
+      <div class="keterangan" id="keterangan"></div>
+    </section>
+
+    <section class="bagian" id="acara">
+      <h2>Acara <span>Mendatang</span></h2>
+      <div class="kartu hitung" id="hitung"></div>
+      <div id="daftarAcara"></div>
+    </section>
+
+    <section class="bagian" id="kontak">
+      <h2>Hubungi <span>Kami</span></h2>
+      <div class="kartu" id="daftarKontak"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

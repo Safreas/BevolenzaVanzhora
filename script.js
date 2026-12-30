@@ -202,6 +202,12 @@ const kata = ["Bevolenza Vanzhora", ...Object.keys(divisiPutri)];
 $("pita").innerHTML = [...kata, ...kata].map(k => `<span>${k}</span>`).join("");
 
 // --- Menu atas
+// tombol Instagram memakai akun di data "kontak" (selama masih contoh, menuju bagian Kontak)
+if (kontak.Instagram && kontak.Instagram !== "@akun_opbs") {
+  $("instagram").href = "https://instagram.com/" + kontak.Instagram.replace("@", "");
+  $("instagram").target = "_blank";
+  $("instagram").rel = "noopener";
+}
 const atas = $("atas");
 const bukaMenu = buka => { atas.classList.toggle("buka", buka); $("tombolMenu").setAttribute("aria-expanded", buka); };
 $("tombolMenu").onclick = () => bukaMenu(!atas.classList.contains("buka"));
@@ -209,7 +215,6 @@ document.querySelectorAll("header a").forEach(a => a.onclick = () => bukaMenu(fa
 
 // tandai menu sesuai bagian yang sedang dibaca
 function saatGulir() {
-  atas.classList.toggle("gulir", scrollY > 40);
   const mentok = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
   let kini = "";
   document.querySelectorAll("main section").forEach(s => { if (s.getBoundingClientRect().top <= innerHeight / 3) kini = s.id; });
